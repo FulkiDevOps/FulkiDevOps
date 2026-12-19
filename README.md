@@ -18,6 +18,7 @@ Software engineer and full-stack developer from Argentina. I build web platforms
 
 ## Code you can read and use
 
+- [aws-cloud-basics](https://github.com/FulkiDevOps/aws-cloud-basics): a learning project with two common AWS designs and a small serverless API in Python, with automated tests.
 - [blender-to-threejs](https://github.com/FulkiDevOps/blender-to-threejs): a project plan with working code to go from an idea to an animated 3D model on the web, using local AI, Blender, an AI assistant and Three.js.
 - [local-image-to-3d](https://github.com/FulkiDevOps/local-image-to-3d): a guide to create 3D models from a picture on your own computer, with a viewer to check them.
 - [Sticky-Notes](https://github.com/FulkiDevOps/Sticky-Notes): full-stack app with NestJS, React, TypeScript, Prisma and PostgreSQL, running on Docker and Nginx.
