@@ -24,7 +24,7 @@ Software engineer and full-stack developer from Argentina. I build web platforms
 
 ## Education
 
-**Systems Engineering**, UNICEN, Argentina (2026). A five-year program in software engineering and computer science.
+**Systems Engineering**, UNICEN, Argentina (2026). A five-year university degree focused on software engineering and computer science.
 
 Currently studying a Blue Team (defensive security) diploma.
 
